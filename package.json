@@ -1,0 +1,1 @@
+{"description":"Writes one funny one-line excuse for green tests while nothing works, to /output/entry.txt","engines":{"node":">=22.6"},"license":"MIT","name":"green-tests-nothing-works-excuse","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
